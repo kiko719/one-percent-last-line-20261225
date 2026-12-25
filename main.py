@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """One Percent, One Last Line: a dying phone's final request.
 
-The phone spends its last percent not on a charger plea but on mercy:
-silence the family group chat, whose endless 'ok' stickers are the
-real slow death. The punch lands on the very last words.
+The speaker is unmistakably the phone itself: it refuses rescue and
+spends its last percent on mercy instead — silence the family group
+chat. The 1% urgency is carried all the way into the punchline, so
+the sticker joke lands as the phone's final judgment on its own end.
 """
 
 import os
 import sys
 
 # The line is assembled from its beats so the timing stays explicit:
-# dramatic setup, the dying wish, then the sticker punchline.
+# the refusal, the dying wish, then the sticker punchline.
 BEATS = (
-    "If I die at 1%, mute the family group in my honor",
-    "47 'ok' stickers is no way to go.",
+    "At 1%, don't save me",
+    "mute the family group. My last 1% deserves better than 47 'ok' stickers.",
 )
 EM_DASH = "\u2014"
 
@@ -31,6 +32,14 @@ def check(line: str) -> None:
         raise ValueError("entry must be one line with no padding or newline")
     if line.count(EM_DASH) != 1:
         raise ValueError("entry must carry exactly one em-dash turn")
+    if not line.startswith("At 1%, "):
+        raise ValueError("entry must open on the 1% urgency")
+    if line.count("1%") != 2:
+        raise ValueError("the 1% must return in the punchline, exactly twice")
+    if "  " in line:
+        raise ValueError("entry must not contain double spaces")
+    if not line.endswith("'ok' stickers."):
+        raise ValueError("entry must close on the sticker punchline")
     if not 1 <= len(line) <= 159:
         raise ValueError(f"entry line is {len(line)} chars, gate is 1-159")
     line.encode("utf-8")  # raises if the text cannot be UTF-8

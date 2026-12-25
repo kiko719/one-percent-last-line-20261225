@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/kiko719/one-percent-last-line-20261225/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 [![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/kiko719/one-percent-last-line-20261225/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 
-A stdlib-only Python program that writes one dramatic, funny final line from a smartphone at 1 percent battery to `/output/entry.txt` (UTF-8, 83 characters, inside the 1-159 gate). The dying phone spends its last wish on mercy from the family group chat:
+A stdlib-only Python program that writes one dramatic, funny final line from a smartphone at 1 percent battery to `/output/entry.txt` (UTF-8, 93 characters, inside the 1-159 gate). The dying phone refuses rescue and spends its last wish on mercy from the family group chat:
 
-> If I die at 1%, mute the family group in my honor—47 'ok' stickers is no way to go.
+> At 1%, don't save me—mute the family group. My last 1% deserves better than 47 'ok' stickers.
 
 ## Run it
 
